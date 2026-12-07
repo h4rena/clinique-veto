@@ -1,5 +1,5 @@
 RewriteEngine On
-RewriteBase /ETU003958/LIVRAISONS_ETU3958_ETU3894/
+RewriteBase /app/
 
 RewriteCond %{REQUEST_FILENAME} !-f
 RewriteCond %{REQUEST_FILENAME} !-d
