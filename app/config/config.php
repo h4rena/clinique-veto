@@ -66,20 +66,7 @@ return [
 	 *         Database Settings          *
 	 **************************************/
 	'database' => [
-    'driver'   => 'mysql',
-    'host'     => '172.16.4.245',
-    'dbname'   => 'db_s2_ETU003958',
-    'user'     => 'ETU003958',
-    'password' => '0XilT4Dh',
-    ],
-    /*
-		'database' => [
-    'driver'   => 'mysql',
-    'host'     => '127.0.0.1',
-    'dbname'   => 'livraison',
-    'user'     => 'root',
-    'password' => '',
-    ],*/
+		'file_path' => __DIR__ . $ds . '..' . $ds . '..' . $ds . 'database' . $ds . 'veto.db',
+	],
 	
-
 ];

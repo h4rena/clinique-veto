@@ -64,7 +64,7 @@ CREATE TABLE product (
     FOREIGN KEY (id_category) REFERENCES category(id)
 );
 
-CREATE TABLE order (
+CREATE TABLE orders (
     id INTEGER PRIMARY KEY AUTOINCREMENT,
     id_customer INTEGER NOT NULL,
     date_commande DATE NOT NULL,
@@ -79,7 +79,7 @@ CREATE TABLE order_line (
     quantite INTEGER NOT NULL,
     prix_unitaire DECIMAL(10, 2) NOT NULL,
     sous_total DECIMAL(10, 2) NOT NULL,
-    FOREIGN KEY (id_order) REFERENCES order(id),
+    FOREIGN KEY (id_order) REFERENCES orders(id),
     FOREIGN KEY (id_product) REFERENCES product(id)
 );
 

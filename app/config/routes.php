@@ -2,10 +2,7 @@
 
 use app\middlewares\SecurityHeadersMiddleware;
 use flight\net\Router;
-use app\controllers\LivraisonController;
-use app\controllers\DetailController;
-use app\controllers\StatController;
-use app\controllers\ZoneController;
+use app\controllers\HelloController;
 
 /**
  * @var Router $router
@@ -14,11 +11,11 @@ use app\controllers\ZoneController;
 $router->group('', function (Router $router) {
 
     $router->get('/', function () {
-        Flight::render('home');
+        Flight::render('hello');
     });
 
     $router->get('/home', function () {
-        Flight::render('home');
+        Flight::render('hello');
     });
 
 
