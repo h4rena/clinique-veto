@@ -22,15 +22,29 @@ class AuthModel {
 }
 
 
-    public function createUser(string $nom,string $email,string $motDePasse,int $roleId ) {
-    $sql = "INSERT INTO (role_id ,nom,email,mot_de_passe) VALUES (:roleId,:nom,:email,:motDePasse)";
-    $stmt = $this->db->prepare($sql);
+public function createUser(string $nom,string $email,string $motDePasse) {
+    $sqlRole = "SELECT id FROM role WHERE libelle = :libelle";
+
+    $stmtRole = $this->db->prepare($sqlRole);
+    $stmtRole->execute(['libelle' => 'CUSTOMER']);
+
+    $role = $stmtRole->fetch(PDO::FETCH_ASSOC);
+
+    if (!$role) {
+        throw new Exception("Le rôle CUSTOMER n'existe pas.");
+    }
+
     $hash = password_hash($motDePasse, PASSWORD_DEFAULT);
+
+    $sql = "INSERT INTO user(role_id, nom, email, mot_de_passe) VALUES (:role_id, :nom, :email, :mot_de_passe)";
+
+    $stmt = $this->db->prepare($sql);
+
     return $stmt->execute([
-        ':role_id' => $roleId,
-        ':nom' => $nom,
-        ':email' => $email,
-        ':mot_de_passe' => $hash
-    ]);
+        'role_id' => $role['id'],
+        'nom' => $nom,
+        'email' => $email,
+        'mot_de_passe' => $hash
+        ]);
     }
 }
