@@ -15,7 +15,7 @@ orderline(panier_achat):id,id_order(fk),id_produit,quantite,prix_unit,sous_total
 
 ## 2.fonctionnalites attendues & pistes de recherche
 
-### Authentification
+### Authentification (3958)
 - [ ] Inscription
 - [ ] Connexion
 - [ ] Déconnexion
@@ -23,54 +23,54 @@ orderline(panier_achat):id,id_order(fk),id_produit,quantite,prix_unit,sous_total
 - [ ] Recherche — Comment stocker un mot de passe en sécurité ?
 - [ ] Recherche — Session ou jeton : quelle différence ?
 
-### Autorisation
+### Autorisation (qui?)
 - [ ] Quatre rôles définis (visiteur, utilisateur, gestionnaire, administrateur)
 - [ ] Pages et actions réservées selon le rôle
 - [ ] Recherche — Authentification et autorisation : quelle différence ?
 - [ ] Recherche — Où vérifier les droits ?
 
-### Navigation
+### Navigation (qui?)
 - [ ] Menu de navigation
 - [ ] Une adresse par écran
 - [ ] Page introuvable (404)
 - [ ] Recherche — Que désigne une route ?
 - [ ] Recherche — Comment traiter une adresse inexistante ?
 
-### Listes
+### Listes (qui?)
 - [ ] Liste des clients (pagination, tri, recherche, filtres)
 - [ ] Liste des produits (pagination, tri, recherche, filtres)
 - [ ] Liste des commandes (pagination, tri, recherche, filtres)
 - [ ] Recherche — Pagination côté client ou côté serveur ?
 - [ ] Recherche — Comment trier et filtrer sans tout charger ?
 
-### Détail
+### Détail (qui?)
 - [ ] Fiche détaillée d'un élément avec ses données liées
 - [ ] Recherche — En quoi consiste le problème N+1 ?
 - [ ] Recherche — Comment réagir à un identifiant inexistant ?
 
-### Formulaire
+### Formulaire (qui?)
 - [ ] Création avec validation
 - [ ] Modification avec validation
 - [ ] Recherche — Où valider les données ?
 - [ ] Recherche — Comment éviter le double envoi ?
 
-### Suppression
+### Suppression (qui?)
 - [ ] Suppression avec confirmation
 - [ ] Recherche — Suppression logique ou définitive ?
 - [ ] Recherche — Que devient une donnée liée ?
 
-### Tableau de bord
+### Tableau de bord (qui?)
 - [ ] Quelques indicateurs clés
 - [ ] Un graphique
 - [ ] Recherche — Quels indicateurs pour ce métier ?
 - [ ] Recherche — Quel graphique pour quelle donnée ?
 
-### Profil et paramètres
+### Profil et paramètres (qui?)
 - [ ] Modification du profil
 - [ ] Modification du mot de passe
 - [ ] Recherche — Quelles modifications demandent une vérification supplémentaire ?
 
-### Retour utilisateur
+### Retour utilisateur (qui?)
 - [ ] Messages de succès et d'erreur
 - [ ] Indicateur de chargement
 - [ ] État vide
