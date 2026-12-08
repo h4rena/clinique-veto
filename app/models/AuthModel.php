@@ -26,12 +26,12 @@ public function createUser(string $nom,string $email,string $motDePasse) {
     $sqlRole = "SELECT id FROM role WHERE libelle = :libelle";
 
     $stmtRole = $this->db->prepare($sqlRole);
-    $stmtRole->execute(['libelle' => 'CUSTOMER']);
+    $stmtRole->execute(['libelle' => 'utilisateur']);
 
     $role = $stmtRole->fetch(PDO::FETCH_ASSOC);
 
     if (!$role) {
-        throw new Exception("Le rôle CUSTOMER n'existe pas.");
+        throw new Exception("Le rôle utilisateur n'existe pas.");
     }
 
     $hash = password_hash($motDePasse, PASSWORD_DEFAULT);
