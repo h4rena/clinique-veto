@@ -18,8 +18,8 @@ orderline(panier_achat):id,id_order(fk),id_produit,quantite,prix_unit,sous_total
 ### Authentification (3958)
 - [ ] Inscription
 - [ ] Connexion
-- [ ] Déconnexion
-- [ ] Réinitialisation du mot de passe
+- [x] Déconnexion
+- [x] Réinitialisation du mot de passe
 - [ ] Recherche — Comment stocker un mot de passe en sécurité ?
 - [ ] Recherche — Session ou jeton : quelle différence ?
 

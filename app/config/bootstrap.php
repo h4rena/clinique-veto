@@ -11,6 +11,20 @@ if(file_exists(__DIR__. $ds . 'config.php') === false) {
 	Flight::halt(500, 'Config file not found. Please create a config.php file in the app/config directory to get started.');
 }
 
+/*
+ * Start the PHP session. It stores the logged-in user and the flash messages.
+ * The cookie flags limit the risk of session theft (XSS) and cross-site sending (CSRF).
+ */
+if (session_status() === PHP_SESSION_NONE) {
+	session_set_cookie_params([
+		'httponly' => true,
+		'samesite' => 'Lax',
+		'secure'   => isset($_SERVER['HTTPS']) && $_SERVER['HTTPS'] !== '' && $_SERVER['HTTPS'] !== 'off',
+		'path'     => '/',
+	]);
+	session_start();
+}
+
 // It is better practice to not use static methods for everything. It makes your
 // app much more difficult to unit test easily.
 // This is important as it connects any static calls to the same $app object
